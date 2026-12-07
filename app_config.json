@@ -1,0 +1,14 @@
+{
+  "deepThink": true,
+  "systemPrompt": "该助手为DeepSeek，由深度求索公司创造。",
+  "search": false,
+  "audioDeviceName": "Microphone (USB Microphone)",
+  "apiKey": "local-dev",
+  "ttsOrigin": "http://192.168.15.20:8086",
+  "autoRead": true,
+  "apiOrigin": "http://127.0.0.1:8082",
+  "ttsVoice": "stella",
+  "temperature": 0.7,
+  "voskOrigin": "http://127.0.0.1:8087",
+  "model": "deepseek-flash"
+}

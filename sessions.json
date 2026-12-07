@@ -1,0 +1,94 @@
+[{
+  "messages": [
+    {
+      "role": "USER",
+      "content": "model:list"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "**Current active:** `local/qwen3.5:4b`\n**Endpoint URL:** `http://192.168.131.221:11434`\n\n| Endpoint | Model | Size | Caps | |\n|---|---|---|---|---|\n| `local` | `KimiDandy/kaizenv10:latest` | 4.66 GB | txt |  |\n| `local` | `aratan/qwen3.7-35b-q4:latest` | 20.55 GB | txt |  |\n| `local` | `all-minilm:33m` | 64 MB | emb |  |\n| `local` | `nomic-embed-text:137m-v1.5-fp16` | 262 MB | emb |  |\n| `local` | `laya:421m-typed-decisions-bf16` | 805 MB | emb |  |\n| `local` | `qwen3-embedding:0.6b` | 610 MB | emb |  |\n| `local` | `qwen3.6:27b` | 16.55 GB | txt |  |\n| `local` | `gemma4:12b` | 7.47 GB | txt |  |\n| `local` | `qwen3-coder:30b` | 17.28 GB | txt |  |\n| `local` | `deepseek-r1:14b` | 8.37 GB | txt |  |\n| `local` | `ishumilin/deepseek-r1-coder-tools:8b` | 14.97 GB | txt |  |\n| `local` | `qwen3-vl:8b` | 5.77 GB | txt |  |\n| `local` | `gpt-oss:20b` | 12.85 GB | txt |  |\n| `local` | `deepseek-r1:8b` | 4.87 GB | txt |  |\n| `local` | `qwen3.5:4b` | 1.80 GB | txt | **(active)** |\n\nTotal: **15** model(s) across **1** endpoint(s).\n\nSwitch: `model:use <endpoint> <model>` или `model:<model>` (если модель уникальна). Любая команда `model:...` фиксирует модель (pinned).\n"
+    },
+    {
+      "role": "USER",
+      "content": "model:list"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "**Current active:** `local/qwen3.5:4b`\n**Endpoint URL:** `http://192.168.131.221:11434`\n\n| Endpoint | Model | Size | Caps | |\n|---|---|---|---|---|\n| `local` | `KimiDandy/kaizenv10:latest` | 4.66 GB | txt |  |\n| `local` | `aratan/qwen3.7-35b-q4:latest` | 20.55 GB | txt |  |\n| `local` | `all-minilm:33m` | 64 MB | emb |  |\n| `local` | `nomic-embed-text:137m-v1.5-fp16` | 262 MB | emb |  |\n| `local` | `laya:421m-typed-decisions-bf16` | 805 MB | emb |  |\n| `local` | `qwen3-embedding:0.6b` | 610 MB | emb |  |\n| `local` | `qwen3.6:27b` | 16.55 GB | txt |  |\n| `local` | `gemma4:12b` | 7.47 GB | txt |  |\n| `local` | `qwen3-coder:30b` | 17.28 GB | txt |  |\n| `local` | `deepseek-r1:14b` | 8.37 GB | txt |  |\n| `local` | `ishumilin/deepseek-r1-coder-tools:8b` | 14.97 GB | txt |  |\n| `local` | `qwen3-vl:8b` | 5.77 GB | txt |  |\n| `local` | `gpt-oss:20b` | 12.85 GB | txt |  |\n| `local` | `deepseek-r1:8b` | 4.87 GB | txt |  |\n| `local` | `qwen3.5:4b` | 1.80 GB | txt | **(active)** |\n\nTotal: **15** model(s) across **1** endpoint(s).\n\nSwitch: `model:use <endpoint> <model>` или `model:<model>` (если модель уникальна). Любая команда `model:...` фиксирует модель (pinned).\n"
+    },
+    {
+      "role": "USER",
+      "content": "model:qwen3.5:4b"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "✅ Switched to `local/qwen3.5:4b` 🔒 pinned\n- endpoint URL: `http://192.168.131.221:11434`\n- api_key: `<none>`\n\n*Client-sent model name will be IGNORED until `model:unpin` or `model:reset`.*\n"
+    },
+    {
+      "role": "USER",
+      "content": "давай поговорим"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "Конечно, давайте поговорим. Чем могу помочь вам сегодня?"
+    },
+    {
+      "role": "USER",
+      "content": "почему у тебя падает ошибка воспроизведения?"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "Извините за путаницу, но я не могу выполнить команду `write:` или `show:` прямо в этом обсуждении. Эти команды предназначены для работы с файлами на вашем компьютере, а не для вставки контента в нашу беседу. Если вы хотите записать файл, вы должны использовать соответствующие команды в вашем интерпретаторе или среде разработки. Пожалуйста, предоставьте мне путь к файлу и содержимое, и я помогу вам с его созданием."
+    },
+    {
+      "role": "USER",
+      "content": "model:   list"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "\n\n**Error:** java.net.ConnectException"
+    },
+    {
+      "role": "USER",
+      "content": "model:list"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "\n\n**Error:** java.net.ConnectException"
+    },
+    {
+      "role": "USER",
+      "content": "model:   list"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "\n\n**Error:** java.net.ConnectException"
+    },
+    {
+      "role": "USER",
+      "content": "model: list"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "**Current active:** `local/deepseek-r1:8b`\n**Endpoint URL:** `http://192.168.131.221:11434`\n\n| Endpoint | Model | Size | Caps | |\n|---|---|---|---|---|\n| `local` | `KimiDandy/kaizenv10:latest` | 4.66 GB | txt |  |\n| `local` | `aratan/qwen3.7-35b-q4:latest` | 20.55 GB | txt |  |\n| `local` | `all-minilm:33m` | 64 MB | emb |  |\n| `local` | `nomic-embed-text:137m-v1.5-fp16` | 262 MB | emb |  |\n| `local` | `laya:421m-typed-decisions-bf16` | 805 MB | emb |  |\n| `local` | `qwen3-embedding:0.6b` | 610 MB | emb |  |\n| `local` | `qwen3.6:27b` | 16.55 GB | txt |  |\n| `local` | `gemma4:12b` | 7.47 GB | txt |  |\n| `local` | `qwen3-coder:30b` | 17.28 GB | txt |  |\n| `local` | `deepseek-r1:14b` | 8.37 GB | txt |  |\n| `local` | `ishumilin/deepseek-r1-coder-tools:8b` | 14.97 GB | txt |  |\n| `local` | `qwen3-vl:8b` | 5.77 GB | txt |  |\n| `local` | `gpt-oss:20b` | 12.85 GB | txt |  |\n| `local` | `deepseek-r1:8b` | 4.87 GB | txt | **(active)** |\n| `local` | `qwen3.5:4b` | 1.80 GB | txt |  |\n\nTotal: **15** model(s) across **1** endpoint(s).\n\nSwitch: `model:use <endpoint> <model>` или `model:<model>` (если модель уникальна). Любая команда `model:...` фиксирует модель (pinned).\n"
+    },
+    {
+      "role": "USER",
+      "content": "model:qwen3.5:4b"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "✅ Switched to `local/qwen3.5:4b` 🔒 pinned\n- endpoint URL: `http://192.168.131.221:11434`\n- api_key: `<none>`\n\n*Client-sent model name will be IGNORED until `model:unpin` or `model:reset`.*\n"
+    },
+    {
+      "role": "USER",
+      "content": "Что такое ии"
+    },
+    {
+      "role": "ASSISTANT",
+      "content": "Интерпретация искусственного интеллекта (ИИ) обычно включает в себя разработку программных систем, способных имитировать человеческое мышление и решение проблем с использованием алгоритмов и машинного обучения. Эти системы могут обрабатывать текст, изображения, аудио и видео, понимать язык, общаться и взаимодействовать с пользователями. ИИ играет ключевую роль в разработке многих современных технологий, таких как рекомендательные системы, голосовые ассистенты, системы оптимизации и другое."
+    }
+  ],
+  "id": "836023f1-b360-4640-bdfe-b018cbb2b938",
+  "title": "model:list"
+}]
